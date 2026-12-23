@@ -59,7 +59,6 @@ jobs:
   uses: actions/setup-node@v4
   with:
     node-version: '22
-
       - name: Set up Rust stable (MSVC x64)
         uses: dtolnay/rust-toolchain@stable
         with:
