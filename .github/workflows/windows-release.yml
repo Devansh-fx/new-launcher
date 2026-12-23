@@ -56,10 +56,9 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up Node.js 22
-        uses: actions/setup-node@v4
-        with:
-          node-version: '22'
-          cache: npm
+  uses: actions/setup-node@v4
+  with:
+    node-version: '22
 
       - name: Set up Rust stable (MSVC x64)
         uses: dtolnay/rust-toolchain@stable
