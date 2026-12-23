@@ -1,0 +1,6 @@
+{
+  "name": "Steel Client",
+  "description": "Next-generation Minecraft Java 1.21.11 Fabric client launcher, mod manager, 3D cosmetic wardrobe, HUD editor, and social platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

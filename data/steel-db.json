@@ -1,0 +1,1038 @@
+{
+  "state": {
+    "steelUser": null,
+    "accounts": [
+      {
+        "id": "acc-offline-default",
+        "username": "Player",
+        "uuid": "00544e59-cb9f-370f-8cdb-f49749ee46b6",
+        "mode": "offline",
+        "skinType": "classic",
+        "skinPresetId": "frost-architect",
+        "active": true,
+        "verified": false,
+        "createdAt": "2026-12-23T11:11:32.675Z",
+        "customSkinDataUrl": ""
+      }
+    ],
+    "profiles": [
+      {
+        "id": "profile-steel-12111",
+        "name": "Steel Performance",
+        "mcVersion": "1.21.11",
+        "loader": "fabric",
+        "loaderVersion": "0.16.10",
+        "performancePreset": "balanced",
+        "ramMb": 4096,
+        "jvmArgs": "-XX:+UseG1GC -XX:MaxGCPauseMillis=200",
+        "javaPath": "Auto (Java 21 LTS)",
+        "serverSafeMode": true,
+        "lastPlayed": "2026-12-23T14:42:22.557Z",
+        "playTimeMinutes": 1840,
+        "iconAccent": "#FF7924",
+        "notes": "Primary Steel Client 1.21.11 Fabric profile with Steel Core HUD & cosmetic sync.",
+        "installedMods": [
+          {
+            "id": "mod-steel-core",
+            "slug": "steel-core",
+            "title": "Steel Core",
+            "author": "Steel Client Development",
+            "version": "1.0.0",
+            "mcVersion": "1.21.11",
+            "loader": "fabric",
+            "category": "HUD",
+            "enabled": true,
+            "source": "built-in",
+            "fileName": "steel-core-1.0.0+1.21.11.jar",
+            "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+            "sizeBytes": 1840000,
+            "description": "Native Steel Client Fabric mod providing HUD modules, Right-Shift GUI, and cosmetic synchronization.",
+            "installedAt": "2026-12-17T11:11:32.674Z"
+          },
+          {
+            "id": "mod-fabric-api",
+            "slug": "fabric-api",
+            "title": "Fabric API",
+            "author": "modmuss50",
+            "version": "0.115.1+1.21.11",
+            "mcVersion": "1.21.11",
+            "loader": "fabric",
+            "category": "Utility",
+            "enabled": true,
+            "source": "modrinth",
+            "fileName": "fabric-api-0.115.1.jar",
+            "sizeBytes": 2310000,
+            "downloads": 94000000,
+            "description": "Lightweight and modular API providing common hooks and intercompatibility measures for Fabric mods.",
+            "installedAt": "2026-12-17T11:11:32.674Z"
+          },
+          {
+            "id": "mod-sodium",
+            "slug": "sodium",
+            "title": "Sodium",
+            "author": "jellysquid3",
+            "version": "0.6.6+mc1.21.11",
+            "mcVersion": "1.21.11",
+            "loader": "fabric",
+            "category": "Performance",
+            "enabled": true,
+            "source": "modrinth",
+            "fileName": "sodium-fabric-0.6.6.jar",
+            "sizeBytes": 1180000,
+            "downloads": 86000000,
+            "description": "The fastest and most compatible rendering engine for Minecraft.",
+            "installedAt": "2026-12-18T11:11:32.674Z"
+          },
+          {
+            "id": "mod-lithium",
+            "slug": "lithium",
+            "title": "Lithium",
+            "author": "jellysquid3",
+            "version": "0.14.7+mc1.21.11",
+            "mcVersion": "1.21.11",
+            "loader": "fabric",
+            "category": "Performance",
+            "enabled": true,
+            "source": "modrinth",
+            "fileName": "lithium-fabric-0.14.7.jar",
+            "sizeBytes": 760000,
+            "downloads": 42000000,
+            "description": "General-purpose optimization mod which works to improve physics, mob AI, and chunk loading.",
+            "installedAt": "2026-12-18T11:11:32.674Z"
+          }
+        ]
+      },
+      {
+        "id": "profile-competitive",
+        "name": "Competitive Arena",
+        "mcVersion": "1.21.11",
+        "loader": "fabric",
+        "loaderVersion": "0.16.10",
+        "performancePreset": "competitive",
+        "ramMb": 4096,
+        "jvmArgs": "-XX:+UseG1GC -XX:MaxGCPauseMillis=100",
+        "javaPath": "Auto (Java 21 LTS)",
+        "serverSafeMode": true,
+        "lastPlayed": "2026-12-22T16:11:32.674Z",
+        "playTimeMinutes": 640,
+        "iconAccent": "#C7CDD6",
+        "notes": "Stripped distractions, stable frame pacing, strict server-safe module lock.",
+        "installedMods": [
+          {
+            "id": "mod-steel-core-comp",
+            "slug": "steel-core",
+            "title": "Steel Core",
+            "author": "Steel Client Development",
+            "version": "1.0.0",
+            "mcVersion": "1.21.11",
+            "loader": "fabric",
+            "category": "HUD",
+            "enabled": true,
+            "source": "built-in",
+            "fileName": "steel-core-1.0.0+1.21.11.jar",
+            "sizeBytes": 1840000,
+            "description": "Native Steel Client Fabric mod.",
+            "installedAt": "2026-12-19T11:11:32.674Z"
+          }
+        ]
+      },
+      {
+        "id": "profile-vanilla",
+        "name": "Vanilla 1.21.11",
+        "mcVersion": "1.21.11",
+        "loader": "vanilla",
+        "loaderVersion": "none",
+        "performancePreset": "balanced",
+        "ramMb": 3072,
+        "jvmArgs": "-XX:+UseG1GC",
+        "javaPath": "Auto (Java 21 LTS)",
+        "serverSafeMode": true,
+        "lastPlayed": "2026-12-20T11:11:32.674Z",
+        "playTimeMinutes": 195,
+        "iconAccent": "#22C55E",
+        "notes": "Unmodified official Minecraft Java Edition instance.",
+        "installedMods": []
+      }
+    ],
+    "activeProfileId": "profile-steel-12111",
+    "cosmetics": [
+      {
+        "id": "titanium-wings",
+        "name": "Titanium Wings",
+        "category": "Wings",
+        "rarity": "Legendary",
+        "description": "Layered brushed-alloy wing feathers with amber trim and articulated hover sweep.",
+        "primaryColor": "#A6AFBC",
+        "secondaryColor": "#FF7924",
+        "accentColor": "#F4F5F7",
+        "animated": true,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "wings",
+        "colorVariants": [
+          {
+            "name": "Brushed Alloy",
+            "primary": "#A6AFBC",
+            "secondary": "#FF7924"
+          },
+          {
+            "name": "Graphite",
+            "primary": "#242933",
+            "secondary": "#C7CDD6"
+          },
+          {
+            "name": "Glacier",
+            "primary": "#94A3B8",
+            "secondary": "#38BDF8"
+          }
+        ]
+      },
+      {
+        "id": "phantom-wings",
+        "name": "Phantom Wings",
+        "category": "Wings",
+        "rarity": "Epic",
+        "description": "Shadowed slate wing membranes trimmed in cool glacial blue.",
+        "primaryColor": "#2B3348",
+        "secondaryColor": "#60A5FA",
+        "animated": true,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "wings",
+        "colorVariants": [
+          {
+            "name": "Phantom Blue",
+            "primary": "#2B3348",
+            "secondary": "#60A5FA"
+          },
+          {
+            "name": "Steel Mist",
+            "primary": "#1E242E",
+            "secondary": "#C7CDD6"
+          }
+        ]
+      },
+      {
+        "id": "dragon-wings",
+        "name": "Dragon Wings",
+        "category": "Wings",
+        "rarity": "Legendary",
+        "description": "Dark obsidian dragon membranes with honed silver spine blades.",
+        "primaryColor": "#181B22",
+        "secondaryColor": "#C7CDD6",
+        "animated": true,
+        "priceLabel": "Code: DRAGONWINGS",
+        "acquisitionType": "promo",
+        "owned": false,
+        "slot": "wings",
+        "colorVariants": [
+          {
+            "name": "Obsidian",
+            "primary": "#181B22",
+            "secondary": "#C7CDD6"
+          },
+          {
+            "name": "Ember",
+            "primary": "#1B110D",
+            "secondary": "#FF7924"
+          }
+        ]
+      },
+      {
+        "id": "inferno-wings",
+        "name": "Inferno Wings",
+        "category": "Wings",
+        "rarity": "Legendary",
+        "description": "Charcoal steel wing blades accented with molten furnace edge glow.",
+        "primaryColor": "#231915",
+        "secondaryColor": "#FF7924",
+        "animated": true,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "wings",
+        "colorVariants": [
+          {
+            "name": "Molten",
+            "primary": "#231915",
+            "secondary": "#FF7924"
+          },
+          {
+            "name": "Ash Silver",
+            "primary": "#1D2026",
+            "secondary": "#C7CDD6"
+          }
+        ]
+      },
+      {
+        "id": "animated-steel-cape",
+        "name": "Steel Cape",
+        "category": "Cape",
+        "rarity": "Legendary",
+        "description": "Woven obsidian cape bearing the geometric Steel Client S emblem.",
+        "primaryColor": "#111319",
+        "secondaryColor": "#FF7924",
+        "accentColor": "#C7CDD6",
+        "animated": true,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "cape",
+        "colorVariants": [
+          {
+            "name": "Forge Orange",
+            "primary": "#111319",
+            "secondary": "#FF7924"
+          },
+          {
+            "name": "Brushed Silver",
+            "primary": "#111319",
+            "secondary": "#C7CDD6"
+          },
+          {
+            "name": "Ice Slate",
+            "primary": "#111319",
+            "secondary": "#38BDF8"
+          }
+        ]
+      },
+      {
+        "id": "inferno-cape",
+        "name": "Inferno Cape",
+        "category": "Cape",
+        "rarity": "Epic",
+        "description": "Deep scorched cloak with rising ember hem flames.",
+        "primaryColor": "#1B110D",
+        "secondaryColor": "#FF7924",
+        "animated": true,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "cape",
+        "colorVariants": [
+          {
+            "name": "Furnace",
+            "primary": "#1B110D",
+            "secondary": "#FF7924"
+          },
+          {
+            "name": "White Hot",
+            "primary": "#1B1410",
+            "secondary": "#FFC266"
+          }
+        ]
+      },
+      {
+        "id": "obsidian-cape",
+        "name": "Obsidian Cape",
+        "category": "Cape",
+        "rarity": "Rare",
+        "description": "Matte basalt weave displaying a clean diamond crest.",
+        "primaryColor": "#101217",
+        "secondaryColor": "#C7CDD6",
+        "animated": true,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "cape",
+        "colorVariants": [
+          {
+            "name": "Basalt Silver",
+            "primary": "#101217",
+            "secondary": "#C7CDD6"
+          },
+          {
+            "name": "Basalt Orange",
+            "primary": "#101217",
+            "secondary": "#FF7924"
+          }
+        ]
+      },
+      {
+        "id": "founder-cape",
+        "name": "Founder Cape",
+        "category": "Cape",
+        "rarity": "Founder",
+        "description": "Early supporter cloak with amber-gold border trim and Steel crest.",
+        "primaryColor": "#16181F",
+        "secondaryColor": "#FFB45C",
+        "animated": true,
+        "priceLabel": "Code: STEELFOUNDER",
+        "acquisitionType": "founder",
+        "owned": false,
+        "slot": "cape",
+        "colorVariants": [
+          {
+            "name": "Founder Gold",
+            "primary": "#16181F",
+            "secondary": "#FFB45C"
+          }
+        ]
+      },
+      {
+        "id": "steel-crown",
+        "name": "Steel Crown",
+        "category": "Crown",
+        "rarity": "Legendary",
+        "description": "Beveled titanium circlet accented by a single forged orange centerpiece.",
+        "primaryColor": "#C7CDD6",
+        "secondaryColor": "#FF7924",
+        "animated": false,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "head",
+        "colorVariants": [
+          {
+            "name": "Forged Steel",
+            "primary": "#C7CDD6",
+            "secondary": "#FF7924"
+          },
+          {
+            "name": "Dark Iron",
+            "primary": "#3A404B",
+            "secondary": "#C7CDD6"
+          },
+          {
+            "name": "Amber Gold",
+            "primary": "#EAB308",
+            "secondary": "#FEF08A"
+          }
+        ]
+      },
+      {
+        "id": "cyber-halo",
+        "name": "Cyber Halo",
+        "category": "Halo",
+        "rarity": "Epic",
+        "description": "Precision orbital ring floating evenly above the player head layer.",
+        "primaryColor": "#C7CDD6",
+        "secondaryColor": "#FF7924",
+        "animated": true,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "head",
+        "colorVariants": [
+          {
+            "name": "Amber",
+            "primary": "#C7CDD6",
+            "secondary": "#FF7924"
+          },
+          {
+            "name": "Ice Blue",
+            "primary": "#CBD5E1",
+            "secondary": "#38BDF8"
+          },
+          {
+            "name": "Emerald",
+            "primary": "#94A3B8",
+            "secondary": "#22C55E"
+          }
+        ]
+      },
+      {
+        "id": "samurai-mask",
+        "name": "Samurai Mask",
+        "category": "Mask",
+        "rarity": "Rare",
+        "description": "Angular dark steel half-face visor with thin accent trim.",
+        "primaryColor": "#17191D",
+        "secondaryColor": "#FF7924",
+        "animated": false,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "face",
+        "colorVariants": [
+          {
+            "name": "Obsidian",
+            "primary": "#17191D",
+            "secondary": "#FF7924"
+          },
+          {
+            "name": "Brushed Silver",
+            "primary": "#94A3B8",
+            "secondary": "#08090B"
+          }
+        ]
+      },
+      {
+        "id": "shoulder-dragon",
+        "name": "Shoulder Dragon",
+        "category": "Companion",
+        "rarity": "Legendary",
+        "description": "Miniature mechanical steel drake hovering beside the right shoulder.",
+        "primaryColor": "#5C6470",
+        "secondaryColor": "#FF7924",
+        "animated": true,
+        "priceLabel": "Code: DRAGONCORE",
+        "acquisitionType": "promo",
+        "owned": false,
+        "slot": "companion",
+        "colorVariants": [
+          {
+            "name": "Iron Drake",
+            "primary": "#5C6470",
+            "secondary": "#FF7924"
+          },
+          {
+            "name": "Frost Drake",
+            "primary": "#C7CDD6",
+            "secondary": "#38BDF8"
+          }
+        ]
+      },
+      {
+        "id": "floating-companion",
+        "name": "Steel Drone",
+        "category": "Companion",
+        "rarity": "Epic",
+        "description": "Compact geometric companion drone orbiting in subtle idle bob.",
+        "primaryColor": "#4A515E",
+        "secondaryColor": "#38BDF8",
+        "animated": true,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "companion",
+        "colorVariants": [
+          {
+            "name": "Cobalt",
+            "primary": "#4A515E",
+            "secondary": "#38BDF8"
+          },
+          {
+            "name": "Forge",
+            "primary": "#3A3E47",
+            "secondary": "#FF7924"
+          }
+        ]
+      },
+      {
+        "id": "animated-auras",
+        "name": "Forge Aura",
+        "category": "Aura",
+        "rarity": "Epic",
+        "description": "Minimal rising ember motes orbiting gently around the player.",
+        "primaryColor": "#FF9A52",
+        "secondaryColor": "#C7CDD6",
+        "animated": true,
+        "priceLabel": "Included",
+        "acquisitionType": "free",
+        "owned": true,
+        "slot": "aura",
+        "colorVariants": [
+          {
+            "name": "Ember",
+            "primary": "#FF9A52",
+            "secondary": "#C7CDD6"
+          },
+          {
+            "name": "Cryo",
+            "primary": "#93C5FD",
+            "secondary": "#E0F2FE"
+          }
+        ]
+      },
+      {
+        "id": "developer-badge",
+        "name": "Developer Badge",
+        "category": "Badge",
+        "rarity": "Developer",
+        "description": "Verified insignia reserved for Steel Core contributors.",
+        "primaryColor": "#22C55E",
+        "secondaryColor": "#15803D",
+        "animated": false,
+        "priceLabel": "Staff Only",
+        "acquisitionType": "developer",
+        "owned": false,
+        "slot": "badge",
+        "colorVariants": [
+          {
+            "name": "Contributor",
+            "primary": "#22C55E",
+            "secondary": "#15803D"
+          }
+        ]
+      }
+    ],
+    "equippedCosmeticIds": [
+      "titanium-wings",
+      "animated-steel-cape",
+      "steel-crown"
+    ],
+    "favoriteCosmeticIds": [
+      "titanium-wings",
+      "animated-steel-cape"
+    ],
+    "cosmeticColorOverrides": {},
+    "cosmeticPresets": [
+      {
+        "id": "preset-foundry",
+        "name": "Steel Vanguard",
+        "equippedIds": [
+          "titanium-wings",
+          "animated-steel-cape",
+          "steel-crown"
+        ],
+        "colorOverrides": {},
+        "createdAt": "2026-12-23T11:11:32.675Z"
+      },
+      {
+        "id": "preset-phantom",
+        "name": "Night Operative",
+        "equippedIds": [
+          "phantom-wings",
+          "obsidian-cape",
+          "samurai-mask",
+          "cyber-halo"
+        ],
+        "colorOverrides": {},
+        "createdAt": "2026-12-23T11:11:32.675Z"
+      }
+    ],
+    "friends": [],
+    "messages": [],
+    "servers": [
+      {
+        "id": "srv-hypixel",
+        "name": "Hypixel Network",
+        "address": "mc.hypixel.net",
+        "category": "featured",
+        "favorite": true,
+        "iconAccent": "#FF9A4D",
+        "description": "Mini-games, SkyBlock, BedWars & Duels"
+      },
+      {
+        "id": "srv-minemen",
+        "name": "Minemen Club",
+        "address": "na.minemen.club",
+        "category": "featured",
+        "favorite": false,
+        "iconAccent": "#FF7924",
+        "description": "Competitive Practice PvP"
+      },
+      {
+        "id": "srv-hoplite",
+        "name": "Hoplite",
+        "address": "hoplite.gg",
+        "category": "featured",
+        "favorite": true,
+        "iconAccent": "#38BDF8",
+        "description": "Battle Royale & Custom SMP"
+      },
+      {
+        "id": "srv-local",
+        "name": "Local Steel LAN",
+        "address": "127.0.0.1:25565",
+        "category": "saved",
+        "favorite": false,
+        "iconAccent": "#C7CDD6",
+        "description": "Offline-capable local testing server"
+      }
+    ],
+    "screenshots": [],
+    "downloads": [
+      {
+        "id": "dl-mc-manifest",
+        "label": "Minecraft 1.21.11 Version Manifest",
+        "category": "Manifest",
+        "url": "https://piston-meta.mojang.com/mc/game/version_manifest_v2.json",
+        "totalBytes": 248320,
+        "downloadedBytes": 248320,
+        "speedBytesPerSec": 0,
+        "sha256": "sha1-verified-mojang-index",
+        "verified": true,
+        "status": "completed",
+        "updatedAt": "2026-12-23T11:11:32.675Z"
+      },
+      {
+        "id": "dl-fabric-core",
+        "label": "steel-core-1.0.0+1.21.11.jar",
+        "category": "Mod",
+        "totalBytes": 1840000,
+        "downloadedBytes": 1840000,
+        "speedBytesPerSec": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "verified": true,
+        "status": "completed",
+        "updatedAt": "2026-12-23T11:11:32.675Z"
+      }
+    ],
+    "news": [
+      {
+        "id": "news-1",
+        "title": "Steel Client 2.0 Skin Engine & Biome Stage",
+        "summary": "Full 64x64 Minecraft Java UV skin mapping, outer overlay layers, 9 biome environments, and 8 character animations.",
+        "body": "Steel Client 2.0 replaces generic geometry with exact Mojang 64x64 skin UV rendering including Classic Steve and Slim Alex models, outer hat/jacket/sleeve/pants overlays, custom PNG skin uploads, textured wings and capes, and atmospheric biome backdrops with parallax and day/night lighting.",
+        "category": "Release",
+        "channel": "Stable",
+        "author": "Steel Client Development",
+        "publishedAt": "2026-12-22T11:11:32.674Z",
+        "pinned": true
+      },
+      {
+        "id": "news-2",
+        "title": "Live Modrinth & Fabric Integration",
+        "summary": "Direct browsing, sorting, conflict checks, and SHA-256 hash verification for local JAR imports.",
+        "body": "Browse verified Fabric mods directly through Modrinth API v2. Steel Client automatically warns about incompatible rendering combinations like OptiFine + Sodium and validates offline profile namespaces.",
+        "category": "Update",
+        "channel": "Stable",
+        "author": "Performance Team",
+        "publishedAt": "2026-12-19T11:11:32.674Z"
+      },
+      {
+        "id": "news-3",
+        "title": "Signed Cosmetic Manifests",
+        "summary": "Cross-player sync separates verified Microsoft accounts from offline local profiles with HMAC-SHA256 signatures.",
+        "body": "Every cosmetic manifest issued by the backend is cryptographically signed so other clients can distinguish verified entitlements from unverified local testing profiles.",
+        "category": "Security",
+        "channel": "Stable",
+        "author": "Security Engineering",
+        "publishedAt": "2026-12-15T11:11:32.674Z"
+      }
+    ],
+    "hudModules": [
+      {
+        "id": "fps",
+        "name": "FPS Display",
+        "category": "HUD",
+        "enabled": true,
+        "x": 0.02,
+        "y": 0.04,
+        "scale": 1,
+        "textColor": "#F4F5F7",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.72,
+        "cornerRadius": 6,
+        "outline": true,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 13,
+        "sampleValue": "248 FPS",
+        "serverSafe": true
+      },
+      {
+        "id": "cps",
+        "name": "CPS Display",
+        "category": "HUD",
+        "enabled": true,
+        "x": 0.02,
+        "y": 0.12,
+        "scale": 1,
+        "textColor": "#F4F5F7",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.72,
+        "cornerRadius": 6,
+        "outline": true,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 13,
+        "sampleValue": "11 | 7 CPS",
+        "serverSafe": true
+      },
+      {
+        "id": "ping",
+        "name": "Ping Display",
+        "category": "HUD",
+        "enabled": true,
+        "x": 0.02,
+        "y": 0.2,
+        "scale": 1,
+        "textColor": "#22C55E",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.72,
+        "cornerRadius": 6,
+        "outline": true,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 13,
+        "sampleValue": "24 ms",
+        "serverSafe": true
+      },
+      {
+        "id": "coords",
+        "name": "Coordinates",
+        "category": "HUD",
+        "enabled": true,
+        "x": 0.02,
+        "y": 0.28,
+        "scale": 1,
+        "textColor": "#F4F5F7",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.72,
+        "cornerRadius": 6,
+        "outline": true,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 12,
+        "sampleValue": "X: 184  Y: 72  Z: -412",
+        "serverSafe": true
+      },
+      {
+        "id": "keystrokes",
+        "name": "Keystrokes",
+        "category": "HUD",
+        "enabled": true,
+        "x": 0.84,
+        "y": 0.04,
+        "scale": 1,
+        "textColor": "#F4F5F7",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.72,
+        "cornerRadius": 6,
+        "outline": true,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 12,
+        "sampleValue": "W / A S D / LMB RMB",
+        "serverSafe": true
+      },
+      {
+        "id": "armor",
+        "name": "Armor Status",
+        "category": "HUD",
+        "enabled": true,
+        "x": 0.82,
+        "y": 0.74,
+        "scale": 1,
+        "textColor": "#C7CDD6",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.65,
+        "cornerRadius": 6,
+        "outline": false,
+        "shadow": true,
+        "locked": false,
+        "fontSize": 12,
+        "sampleValue": "H 98% · C 92% · L 95% · B 89%",
+        "serverSafe": true
+      },
+      {
+        "id": "biome",
+        "name": "Biome Display",
+        "category": "HUD",
+        "enabled": false,
+        "x": 0.42,
+        "y": 0.04,
+        "scale": 1,
+        "textColor": "#C7CDD6",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.7,
+        "cornerRadius": 6,
+        "outline": true,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 12,
+        "sampleValue": "Cherry Grove",
+        "serverSafe": true
+      },
+      {
+        "id": "potions",
+        "name": "Potion Effects",
+        "category": "HUD",
+        "enabled": false,
+        "x": 0.02,
+        "y": 0.44,
+        "scale": 1,
+        "textColor": "#F4F5F7",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.7,
+        "cornerRadius": 6,
+        "outline": true,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 12,
+        "sampleValue": "Speed II · 01:42",
+        "serverSafe": true
+      },
+      {
+        "id": "memory",
+        "name": "Memory Usage",
+        "category": "HUD",
+        "enabled": false,
+        "x": 0.84,
+        "y": 0.24,
+        "scale": 1,
+        "textColor": "#C7CDD6",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.7,
+        "cornerRadius": 6,
+        "outline": true,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 12,
+        "sampleValue": "2.1 / 4.0 GB",
+        "serverSafe": true
+      },
+      {
+        "id": "clock",
+        "name": "Clock & Session Timer",
+        "category": "HUD",
+        "enabled": false,
+        "x": 0.84,
+        "y": 0.34,
+        "scale": 1,
+        "textColor": "#F4F5F7",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.7,
+        "cornerRadius": 6,
+        "outline": true,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 12,
+        "sampleValue": "00:24:18",
+        "serverSafe": true
+      },
+      {
+        "id": "crosshair",
+        "name": "Custom Crosshair",
+        "category": "Visual",
+        "enabled": true,
+        "x": 0.48,
+        "y": 0.47,
+        "scale": 1,
+        "textColor": "#FF7924",
+        "bgColor": "#000000",
+        "bgOpacity": 0,
+        "cornerRadius": 0,
+        "outline": false,
+        "shadow": false,
+        "locked": true,
+        "fontSize": 12,
+        "sampleValue": "+ Crosshair",
+        "serverSafe": true
+      },
+      {
+        "id": "low-fire",
+        "name": "Low Fire Overlay",
+        "category": "Visual",
+        "enabled": true,
+        "x": 0.48,
+        "y": 0.82,
+        "scale": 1,
+        "textColor": "#C7CDD6",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.6,
+        "cornerRadius": 6,
+        "outline": false,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 12,
+        "sampleValue": "Offset -0.35",
+        "serverSafe": true
+      },
+      {
+        "id": "zoom",
+        "name": "Smooth Zoom",
+        "category": "Visual",
+        "enabled": true,
+        "x": 0.34,
+        "y": 0.82,
+        "scale": 1,
+        "textColor": "#C7CDD6",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.6,
+        "cornerRadius": 6,
+        "outline": false,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 12,
+        "sampleValue": "Key: C (4x)",
+        "serverSafe": true
+      },
+      {
+        "id": "toggle-sprint",
+        "name": "Toggle Sprint",
+        "category": "QoL",
+        "enabled": true,
+        "x": 0.02,
+        "y": 0.9,
+        "scale": 1,
+        "textColor": "#F4F5F7",
+        "bgColor": "#08090B",
+        "bgOpacity": 0.72,
+        "cornerRadius": 6,
+        "outline": true,
+        "shadow": false,
+        "locked": false,
+        "fontSize": 11,
+        "sampleValue": "[Sprinting (Toggled)]",
+        "serverSafe": true
+      }
+    ],
+    "settings": {
+      "environment": "ocean-sunset",
+      "customPanoramaUrl": "",
+      "timeOfDay": 12,
+      "ambientParticles": true,
+      "lowPerformanceMode": false,
+      "reducedMotion": false,
+      "animationsEnabled": true,
+      "launchBehavior": "minimize",
+      "releaseChannel": "Stable",
+      "showFriendsInScene": true,
+      "cosmeticVisibility": "all",
+      "cosmeticRenderLimit": 24,
+      "autoConnectSync": true,
+      "discordRichPresence": true,
+      "discordHideServer": false,
+      "discordHideUsername": false,
+      "discordClientId": "",
+      "microsoftClientId": "",
+      "snapToGrid": true,
+      "hudProfileName": "Default Arena",
+      "backendUrl": "window.location.origin",
+      "privacyStatusVisible": true,
+      "privacyDirectMessages": "friends",
+      "showOuterLayers": true,
+      "showNameplate": true,
+      "rightSidebarCollapsed": false
+    },
+    "reports": [],
+    "auditLogs": [
+      {
+        "id": "aud-1798036942557-f3g7",
+        "actor": "Player",
+        "action": "LAUNCH_PREPARED",
+        "detail": "Steel Performance (1.21.11 fabric)",
+        "timestamp": "2026-12-23T14:42:22.557Z"
+      },
+      {
+        "id": "aud-1798025460262-1uud",
+        "actor": "Player",
+        "action": "LAUNCH_PREPARED",
+        "detail": "Steel Performance (1.21.11 fabric)",
+        "timestamp": "2026-12-23T11:31:00.262Z"
+      },
+      {
+        "id": "aud-1798024333558-hhoe",
+        "actor": "Player",
+        "action": "LAUNCH_PREPARED",
+        "detail": "Steel Performance (1.21.11 fabric)",
+        "timestamp": "2026-12-23T11:12:13.558Z"
+      },
+      {
+        "id": "aud-1",
+        "actor": "System",
+        "action": "BOOTSTRAP",
+        "detail": "Initialized Steel Client workspace and verified starter cosmetic catalog.",
+        "timestamp": "2026-12-23T11:11:32.675Z"
+      }
+    ],
+    "adminUsers": [],
+    "notifications": [
+      {
+        "id": "notif-1",
+        "title": "Steel Client Ready",
+        "body": "64x64 skin engine, 9 biomes, and live Modrinth search are ready.",
+        "timestamp": "2026-12-23T11:11:32.675Z",
+        "read": false
+      }
+    ],
+    "savedSkins": []
+  },
+  "credentials": {}
+}

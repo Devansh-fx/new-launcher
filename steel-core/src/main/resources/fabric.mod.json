@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "steel-core",
+  "version": "${version}",
+  "name": "Steel Core",
+  "description": "Steel Client companion Fabric mod providing client hooks and launcher integration for Minecraft 1.21.11.",
+  "authors": ["Steel Client Contributors"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "net.steelclient.core.SteelCoreClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

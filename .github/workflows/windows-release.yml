@@ -1,0 +1,143 @@
+name: Steel Client Windows Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+  workflow_dispatch:
+    inputs:
+      release_tag:
+        description: 'Release tag to publish (e.g. v5.0.0)'
+        required: false
+        default: 'v5.0.0'
+
+permissions:
+  contents: write
+
+jobs:
+  build-fabric-core:
+    name: Build Steel Core Fabric Mod (Java 21)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Java 21 (Temurin)
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Set up Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.14'
+
+      - name: Build steel-core-1.21.11.jar
+        working-directory: steel-core
+        run: |
+          gradle build --no-daemon
+          mkdir -p ../release-out
+          JAR=$(ls build/libs/steel-core-*.jar | grep -v sources | grep -v dev | head -n 1)
+          cp "$JAR" ../release-out/steel-core-1.21.11.jar
+          ls -lh ../release-out/
+
+      - name: Upload Fabric JAR artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: steel-core-jar
+          path: release-out/steel-core-1.21.11.jar
+
+  build-windows-desktop:
+    name: Build Steel Client Windows Installer (x64)
+    runs-on: windows-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+
+      - name: Set up Rust stable (MSVC x64)
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: x86_64-pc-windows-msvc
+
+      - name: Cache Rust build
+        uses: swatinem/rust-cache@v2
+        with:
+          workspaces: src-tauri
+
+      - name: Verify committed Steel Client icons
+        shell: pwsh
+        run: |
+          if (-not (Test-Path "src-tauri/icons/icon.ico")) { throw "Missing src-tauri/icons/icon.ico" }
+          Get-ChildItem "src-tauri/icons"
+
+      - name: Install frontend dependencies & build Vite bundle
+        run: |
+          npm install --no-audit --no-fund
+          npm run build
+
+      - name: Install Tauri CLI 2 and build NSIS installer + binary
+        run: |
+          npm install --no-save @tauri-apps/cli@2
+          npx tauri build --bundles nsis
+
+      - name: Collect named Windows release files
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force -Path "release-out" | Out-Null
+          $setup = Get-ChildItem "src-tauri/target/release/bundle/nsis/*-setup.exe" | Select-Object -First 1
+          if (-not $setup) { throw "NSIS setup installer was not produced." }
+          Copy-Item $setup.FullName "release-out/SteelClient-Setup-x64.exe" -Force
+          Copy-Item "src-tauri/target/release/steel-client.exe" "release-out/SteelClient-Portable.exe" -Force
+          Get-ChildItem "release-out"
+
+      - name: Upload Windows artifacts
+        uses: actions/upload-artifact@v4
+        with:
+          name: steel-client-windows-x64
+          path: release-out/*.exe
+
+  publish-release:
+    name: Compute Checksums & Publish GitHub Release
+    needs: [build-fabric-core, build-windows-desktop]
+    runs-on: ubuntu-latest
+    steps:
+      - name: Download Fabric JAR
+        uses: actions/download-artifact@v4
+        with:
+          name: steel-core-jar
+          path: release-out
+
+      - name: Download Windows Executables
+        uses: actions/download-artifact@v4
+        with:
+          name: steel-client-windows-x64
+          path: release-out
+
+      - name: Generate SHA256SUMS.txt
+        working-directory: release-out
+        run: |
+          sha256sum SteelClient-Setup-x64.exe SteelClient-Portable.exe steel-core-1.21.11.jar > SHA256SUMS.txt
+          cat SHA256SUMS.txt
+
+      - name: Publish Release Assets to GitHub Releases
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ inputs.release_tag || github.ref_name }}
+          name: Steel Client ${{ inputs.release_tag || github.ref_name }}
+          draft: false
+          prerelease: false
+          generate_release_notes: true
+          files: |
+            release-out/SteelClient-Setup-x64.exe
+            release-out/SteelClient-Portable.exe
+            release-out/steel-core-1.21.11.jar
+            release-out/SHA256SUMS.txt
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

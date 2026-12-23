@@ -1,0 +1,1165 @@
+# STEEL CLIENT
+## Next-Generation Minecraft Java Client for Windows
+
+Act as a senior software architect, Java developer, Minecraft Fabric mod developer, UI/UX designer, cybersecurity engineer, backend developer and Windows application engineer.
+
+Build a complete, functional, production-ready Minecraft client named **Steel Client**.
+
+Steel Client must combine the performance of modern Minecraft optimization clients, the customization capabilities of Feather Client, and an original premium animated user interface.
+
+Do not create a website pretending to be a Minecraft launcher. Build an actual installable Windows desktop application that downloads authorized Minecraft components, manages game instances and launches Minecraft.
+
+## 1. Product identity
+
+- Product name: Steel Client
+- Tagline: Forged for Performance.
+- Publisher: Steel Client Development
+- Platform: Windows 10 and Windows 11
+- Architecture: Windows x64
+- Primary game: Minecraft Java Edition
+- Initial Minecraft version: 1.21.11
+- Primary mod loader: Fabric
+- Design: Premium, futuristic, metallic, minimalist and gaming-focused.
+
+Create an original Steel Client logo using a metallic S-shaped symbol with sharp geometric edges.
+
+Do not copy Feather, Lunar, Badlion or other client branding or proprietary assets.
+
+## 2. Technology stack
+
+Use a maintainable production-grade architecture:
+
+- Tauri 2 for the Windows desktop launcher.
+- Rust for native launcher operations and process management.
+- React and TypeScript for the frontend.
+- Tailwind CSS for interface styling.
+- Motion for UI animations.
+- Three.js for interactive Minecraft character previews.
+- Java 21 for the Minecraft 1.21.11 client mod.
+- Fabric Loader, Fabric API and Mixin.
+- Gradle for Minecraft mod compilation.
+- Node.js and TypeScript for backend services.
+- PostgreSQL for production data.
+- Redis for presence, caching and temporary sessions.
+- WebSocket for real-time social and cosmetic synchronization.
+- SQLite for local launcher data.
+- Windows Credential Manager or equivalent secure credential storage.
+- NSIS or MSI for Windows installation.
+
+Verify all dependency versions and Minecraft mappings before implementation. Do not invent dependency versions or APIs.
+
+## 3. Reference-based launcher design
+
+Use the attached screenshot as the main layout reference.
+
+The reference contains a large Minecraft environment with three player characters, a version selector, a prominent Play button, and a right sidebar containing friends, servers and news.
+
+Recreate this general layout with original Steel Client styling.
+
+### Design system
+
+Use the following color palette:
+
+- Main background: #08090C
+- Secondary background: #101217
+- Card background: #151820
+- Metallic silver: #B8C2CC
+- Primary accent: #FF7A18
+- Secondary accent: #FFB45C
+- Main text: #F5F7FA
+- Muted text: #858B98
+- Success: #22C55E
+- Error: #EF4444
+
+Use clean typography, subtle borders, metallic highlights, restrained gradients and realistic shadows.
+
+Avoid excessive neon, unnecessary glassmorphism, oversized text and generic AI-generated dashboard designs.
+
+### Launcher navigation
+
+Create fully functional pages:
+
+- Home
+- Play
+- Mod Manager
+- Cosmetics
+- Wardrobe
+- Friends
+- Multiplayer
+- Screenshots
+- Profiles
+- Downloads
+- Settings
+- Account Manager
+- News
+- Support
+
+Add a collapsible navigation sidebar with animated icons and smooth page transitions.
+
+## 4. Animated launcher home screen
+
+Create a real-time interactive Minecraft scene.
+
+Display the active player's skin in the center and optionally two friends or additional profiles on either side.
+
+Features:
+
+- Accurate Minecraft skin rendering.
+- Classic and slim player models.
+- Mouse-controlled character rotation.
+- Idle breathing animation.
+- Walking animation.
+- Waving animation.
+- Character selection animation.
+- Animated capes.
+- Animated wings.
+- Cosmetic previews.
+- Realistic block-based shadows.
+- Smooth camera movement.
+- Interactive environment selection.
+- Day and night cycles.
+- Optional ambient particles.
+
+Available environments:
+
+- The End
+- Nether
+- Overworld
+- Cherry Grove
+- Snowy Mountains
+- Medieval Castle
+- Steel Arena
+- Custom panorama
+
+Use original or properly licensed assets.
+
+Add a low-performance mode that replaces the real-time 3D scene with a static background.
+
+Pause animations when the launcher is minimized.
+
+## 5. Play and Minecraft launch system
+
+Build a genuine Minecraft launching engine.
+
+The launcher must:
+
+- Retrieve official Minecraft version manifests.
+- Resolve version-specific libraries.
+- Download authorized game files.
+- Download required assets.
+- Verify file integrity using published hashes.
+- Install compatible Java runtimes.
+- Install Fabric Loader.
+- Manage native libraries.
+- Generate correct JVM arguments.
+- Generate correct game arguments.
+- Launch the Java process.
+- Monitor game process status.
+- Capture Minecraft logs.
+- Detect crashes.
+- Provide understandable error messages.
+- Repair missing or corrupted files.
+- Resume interrupted downloads.
+- Support cancellation.
+- Prevent duplicate installations.
+
+The Play button must actually launch Minecraft.
+
+Show live launch stages:
+
+1. Checking game files.
+2. Resolving dependencies.
+3. Downloading missing files.
+4. Preparing Java.
+5. Loading mods.
+6. Applying optimization settings.
+7. Starting Minecraft.
+
+Display real download speed, progress, file size and estimated remaining time.
+
+Allow the launcher to close, minimize or remain open when Minecraft starts.
+
+## 6. Account and authentication system
+
+Support two clearly separated account modes.
+
+### Microsoft account
+
+- Official Microsoft OAuth authentication.
+- Xbox Live and Minecraft authentication.
+- Minecraft entitlement verification.
+- Automatic token refresh.
+- Multiple account profiles.
+- Secure account switching.
+- Official Minecraft skins and UUIDs.
+
+Never ask users to enter Microsoft passwords directly into Steel Client.
+
+### Offline / non-premium profiles
+
+Provide an offline profile mode for permitted local gameplay and servers that explicitly allow offline authentication, using lawfully obtained game files.
+
+Features:
+
+- Custom local username.
+- Locally generated offline UUID.
+- Local profile avatar.
+- Custom Steel Client skin.
+- Offline profile switching.
+- Offline-compatible cosmetic identity.
+- Clear offline account indicator.
+
+Do not bypass Minecraft ownership verification, forge Microsoft sessions or circumvent premium server authentication.
+
+Clearly distinguish verified Microsoft identities from offline Steel identities.
+
+## 7. Minecraft version management
+
+Build a complete version selector.
+
+Initially support Minecraft 1.21.11 Fabric with a tested compatibility matrix.
+
+Design the system to support additional Minecraft versions through separate adapters.
+
+Provide:
+
+- Vanilla profiles.
+- Fabric profiles.
+- Custom modded profiles.
+- Multiple isolated installations.
+- Separate saves and configuration folders.
+- Version-specific Java selection.
+- Instance duplication.
+- Instance import and export.
+- Profile backups.
+- Version compatibility warnings.
+- Custom JVM arguments.
+
+Do not claim support for versions that have not been implemented and tested.
+
+## 8. Complete performance optimization engine
+
+Optimize Steel Client for Windows 10 computers, including older systems and integrated graphics.
+
+Integrate compatible, legally redistributable optimization mods or install them through their authorized distribution APIs.
+
+Potential integrations include:
+
+- Sodium
+- Lithium
+- FerriteCore
+- ImmediatelyFast
+- Entity Culling
+- More Culling
+- ModernFix
+- Dynamic FPS
+- Enhanced Block Entities
+- Krypton
+- Noisium
+- Iris Shaders
+- Sodium Extra
+
+Only enable mods verified to support the selected Minecraft version.
+
+Never load incompatible or duplicate optimization mods.
+
+### Hardware detection
+
+Detect:
+
+- CPU model.
+- CPU core count.
+- Installed RAM.
+- Available RAM.
+- GPU model.
+- GPU capabilities.
+- Windows version.
+- Available disk space.
+- Java runtime.
+- Display resolution.
+
+Recommend appropriate settings automatically.
+
+### Performance presets
+
+**Potato Mode**
+
+- Minimal particles.
+- Reduced render distance.
+- Reduced simulation distance.
+- Simplified animations.
+- Low graphics.
+- Disabled shaders.
+- Reduced background resource usage.
+
+**Competitive Mode**
+
+- Low visual distractions.
+- Responsive rendering.
+- Stable frame pacing.
+- Lightweight HUD.
+- Reduced unnecessary particles.
+
+**Balanced Mode**
+
+- Balanced visual quality and performance.
+- Automatic hardware-based settings.
+
+**Ultra Mode**
+
+- Higher render distance.
+- Enhanced visuals.
+- Optional shaders.
+- Advanced cosmetic rendering.
+
+Add configurable RAM allocation and safe JVM settings.
+
+Do not allocate all available system memory.
+
+Do not modify Windows security settings, disable antivirus or apply unsafe registry optimizations.
+
+Do not advertise fabricated FPS improvements. Measure and document actual benchmark results.
+
+## 9. Advanced mod manager
+
+Build a Feather-style mod management experience.
+
+Integrate Modrinth's authorized API and optionally CurseForge's official API where permitted.
+
+Features:
+
+- Search mods.
+- Browse popular mods.
+- Browse recently updated mods.
+- Category filters.
+- Version filters.
+- Loader filters.
+- Mod screenshots.
+- Author information.
+- Mod descriptions.
+- Download counts.
+- Dependency resolution.
+- One-click installation.
+- One-click uninstall.
+- Enable and disable mods.
+- Automatic compatible updates.
+- Update rollback.
+- Mod conflict detection.
+- Modpack import and export.
+- Local JAR installation.
+- Drag-and-drop installation.
+- Mod configuration access.
+
+Mod categories:
+
+- Performance
+- PvP
+- Utility
+- Graphics
+- HUD
+- Quality of Life
+- Adventure
+- Multiplayer
+- Accessibility
+
+Verify file hashes and display warnings for untrusted local JAR files.
+
+Do not execute downloaded mods inside the launcher process.
+
+Respect mod licenses, attribution requirements and redistribution restrictions.
+
+## 10. Built-in Steel Client mods
+
+Create a native Fabric mod named Steel Core.
+
+Steel Core must provide modular in-game functionality with a common settings framework.
+
+### HUD modules
+
+- FPS display.
+- CPS display.
+- Ping display.
+- Keystrokes.
+- Coordinates.
+- Direction indicator.
+- Compass.
+- Armor status.
+- Potion effects.
+- Item durability.
+- Clock.
+- Session timer.
+- Biome display.
+- Memory usage.
+- Speedometer.
+- Combo counter.
+- Target information where permitted.
+- Inventory preview.
+- Server address display.
+- Day counter.
+- Equipment status.
+- Item counter.
+
+### Visual modules
+
+- Custom crosshair.
+- Hit color customization.
+- Damage tint customization.
+- Low fire overlay.
+- Clear water visual settings.
+- Custom particles.
+- Enchantment glint settings.
+- Custom block outline.
+- Motion blur.
+- Camera shake settings.
+- View bobbing controls.
+- Smooth zoom.
+- Third-person camera controls.
+- Weather visual controls.
+- Time-of-day visual controls.
+- Custom menu backgrounds.
+- Screenshot enhancement.
+- Cosmetic animations.
+
+### Quality-of-life modules
+
+- Toggle sprint.
+- Toggle sneak.
+- Screenshot manager.
+- Chat timestamps.
+- Chat filters.
+- Chat history.
+- Chat shortcuts.
+- Auto reconnect with configurable delay.
+- Server switching.
+- Resource pack manager.
+- Sound controls.
+- Notification manager.
+- Custom keybinds.
+- Inventory organization where permitted.
+- Accessibility settings.
+
+All gameplay modules must respect multiplayer server rules.
+
+Do not include kill aura, aim assist, reach hacks, autoclickers, X-ray, packet manipulation, anti-cheat bypasses or unfair automation.
+
+Provide a server-safe profile that disables restricted modules.
+
+## 11. Premium in-game interface
+
+Create an original custom Minecraft GUI.
+
+Default keybind: Right Shift.
+
+Opening the Steel menu should display:
+
+- Mods
+- HUD Editor
+- Cosmetics
+- Friends
+- Settings
+- Profiles
+- Performance
+
+Include:
+
+- Animated module cards.
+- Search bar.
+- Category navigation.
+- Smooth scrolling.
+- Module toggles.
+- Color pickers.
+- Sliders.
+- Dropdown menus.
+- Keybind selectors.
+- Reset buttons.
+- Favorite modules.
+- Tooltips.
+- Context menus.
+- Real-time previews.
+
+The interface must render natively inside Minecraft.
+
+Do not use an external web overlay as a replacement for the in-game GUI.
+
+Ensure GUI scaling works at different screen resolutions.
+
+## 12. Advanced HUD editor
+
+Build a drag-and-drop HUD editor.
+
+Allow players to:
+
+- Move HUD elements anywhere.
+- Resize modules.
+- Change text colors.
+- Change backgrounds.
+- Change opacity.
+- Adjust corner radius.
+- Add shadows.
+- Change font size.
+- Enable outlines.
+- Snap elements to a grid.
+- Align multiple elements.
+- Lock positions.
+- Reset positions.
+- Save multiple HUD profiles.
+- Import and export layouts.
+
+Provide live previews.
+
+Save positions using normalized screen coordinates so layouts work across resolutions.
+
+## 13. Original Steel Client cosmetics
+
+Build a complete original cosmetic system.
+
+Cosmetic categories:
+
+- Capes.
+- Animated capes.
+- Wings.
+- Dragon wings.
+- Angel wings.
+- Mechanical wings.
+- Halos.
+- Crowns.
+- Hats.
+- Masks.
+- Bandanas.
+- Backpacks.
+- Shoulder pets.
+- Floating companions.
+- Weapon visual skins.
+- Particle trails.
+- Footstep effects.
+- Auras.
+- Emotes.
+- Nameplate badges.
+- Animated nameplate effects.
+
+Create original starter cosmetics:
+
+- Steel Crown
+- Inferno Wings
+- Void Cape
+- Cyber Halo
+- Phantom Mask
+- Titanium Wings
+- Obsidian Cape
+- Frost Aura
+- Steel Dragon
+- Founder Cape
+- Developer Badge
+- Steel Knight Helmet
+
+Cosmetics must remain visual only and must not modify hitboxes, combat abilities or gameplay statistics.
+
+### Cosmetic wardrobe
+
+Create a 3D wardrobe inside the launcher and in-game.
+
+Include:
+
+- Cosmetic previews.
+- Equip and unequip.
+- Category filtering.
+- Favorites.
+- Owned cosmetics.
+- Locked cosmetics.
+- Cosmetic presets.
+- Animation previews.
+- Color variants.
+- Cosmetic descriptions.
+- Rarity labels.
+- Reset outfit.
+
+## 14. Cross-player cosmetic synchronization
+
+This is a mandatory core feature.
+
+When two players using Steel Client join the same Minecraft server, they must be able to see each other's equipped Steel cosmetics.
+
+The system must work without requiring a server plugin for supported environments.
+
+Architecture:
+
+1. Player signs into their Steel account.
+2. Steel Core establishes an authenticated connection to the Steel backend.
+3. Backend validates the player's cosmetic ownership.
+4. Equipped cosmetic IDs are stored server-side.
+5. Client identifies nearby Minecraft players.
+6. Backend resolves their verified Steel identities.
+7. Client retrieves their authorized cosmetic configurations.
+8. Client downloads missing cosmetic assets.
+9. Assets are cached and validated.
+10. Steel Core renders cosmetics on the correct Minecraft player model.
+11. WebSocket events update equipped cosmetics in real time.
+
+Include:
+
+- Secure account identity mapping.
+- Verified Microsoft UUID support.
+- Separate offline identity namespace.
+- Server-scoped presence.
+- Signed cosmetic manifests.
+- Asset caching.
+- Rate limiting.
+- Reconnection.
+- Animation synchronization.
+- Distance-based rendering.
+- Cosmetic visibility settings.
+- Individual player blocking.
+- Cosmetic rendering limits.
+- Low-performance mode.
+
+Never trust a username alone as proof of identity or ownership.
+
+For offline servers, clearly label unverified identities and prevent impersonation of verified accounts.
+
+If a player is not using Steel Client, they will not see custom Steel cosmetics unless a compatible server-side integration or resource pack is installed.
+
+## 15. Discord integration
+
+Create two separate Discord integration systems.
+
+### Discord account linking
+
+Use official Discord OAuth2.
+
+Allow users to:
+
+- Connect their Discord account.
+- Disconnect their Discord account.
+- Display their Discord username.
+- Display their Discord avatar.
+- Receive optional Steel community roles through an authorized bot.
+- Open the official Steel Client Discord community.
+
+Use secure OAuth flows and server-side token handling.
+
+Never request Discord user tokens or passwords.
+
+### Discord Rich Presence
+
+Use a supported Discord Rich Presence integration.
+
+Display configurable activities such as:
+
+- Browsing Steel Client.
+- Installing mods.
+- Customizing cosmetics.
+- Playing Minecraft.
+- Playing Minecraft 1.21.11.
+- Playing Singleplayer.
+- Playing Multiplayer.
+- Playing on a selected server.
+- Session duration.
+
+Example:
+
+Steel Client
+
+Playing Minecraft 1.21.11
+
+Multiplayer • 24 minutes elapsed
+
+Add Steel Client branding assets and optional community buttons where supported.
+
+Allow players to hide their server address, username and activity.
+
+Rich Presence should fail gracefully when Discord is not running.
+
+## 16. Friends and social system
+
+Build a real-time social system.
+
+Features:
+
+- Steel usernames.
+- Friend requests.
+- Accept and reject requests.
+- Remove friends.
+- Block users.
+- Online and offline status.
+- In-game status.
+- Launcher status.
+- Private messages.
+- Party invitations.
+- Join-server invitations.
+- Friend cosmetic previews.
+- Favorite friends.
+- Notification controls.
+- Privacy settings.
+- Report and moderation tools.
+
+Add a friends sidebar similar to the reference screenshot.
+
+Use WebSocket events for live presence and notifications.
+
+Prevent unauthorized access to private messages and presence information.
+
+## 17. Multiplayer server browser
+
+Create a complete Minecraft server manager.
+
+Features:
+
+- Add servers.
+- Edit servers.
+- Remove servers.
+- Favorite servers.
+- Server icons.
+- Server MOTD.
+- Online player count.
+- Maximum player count.
+- Ping.
+- Supported version.
+- Server status.
+- Recently played servers.
+- Featured servers.
+- Direct connection.
+- Server search.
+
+Retrieve server status using legitimate Minecraft status protocols.
+
+Never display fake online player counts.
+
+Featured servers must be configurable through the admin panel.
+
+## 18. Screenshot and replay management
+
+Build a screenshot gallery.
+
+Features:
+
+- Automatic screenshot detection.
+- Image previews.
+- Fullscreen viewing.
+- Search by date.
+- Delete and rename.
+- Open file location.
+- Copy image.
+- Export screenshots.
+- Optional Discord sharing with user confirmation.
+
+Add optional Replay Mod integration only when compatible and permitted.
+
+## 19. Steel account backend
+
+Create a secure backend for:
+
+- Steel account registration.
+- Account login.
+- Email verification.
+- Password recovery.
+- Microsoft account linking.
+- Discord account linking.
+- Cosmetic inventory.
+- Equipped cosmetics.
+- Friends.
+- Presence.
+- Notifications.
+- User preferences.
+- Moderation.
+- Device sessions.
+
+Use Argon2id for password hashing if password-based accounts are supported.
+
+Implement short-lived access tokens, rotating refresh tokens, session revocation, input validation and rate limiting.
+
+Do not store credentials in plaintext.
+
+## 20. Database structure
+
+Create properly indexed database tables for:
+
+- users
+- minecraft_accounts
+- discord_accounts
+- sessions
+- cosmetics
+- cosmetic_assets
+- cosmetic_ownership
+- equipped_cosmetics
+- cosmetic_presets
+- friends
+- friend_requests
+- blocked_users
+- conversations
+- messages
+- presence
+- notifications
+- servers
+- announcements
+- client_versions
+- download_manifests
+- reports
+- bans
+- audit_logs
+- user_settings
+
+Include migrations, foreign keys, timestamps and ownership validation.
+
+## 21. Admin dashboard
+
+Create a separate secure web-based admin dashboard.
+
+Features:
+
+- User management.
+- Cosmetic creation.
+- Cosmetic asset uploads.
+- Cosmetic granting.
+- Cosmetic revocation.
+- Cosmetic rarity management.
+- Featured server management.
+- Announcements.
+- Launcher news.
+- Release management.
+- User reports.
+- Moderation tools.
+- Account suspension.
+- Service status.
+- Error monitoring.
+- Audit logs.
+- Role-based permissions.
+
+Admin roles:
+
+- Owner
+- Administrator
+- Developer
+- Moderator
+- Cosmetic Designer
+- Support
+
+Require secure administrator authentication and MFA.
+
+Do not hardcode administrator credentials.
+
+## 22. Cosmetic store
+
+Create an optional cosmetic store.
+
+Include:
+
+- Free cosmetics.
+- Premium cosmetics.
+- Founder cosmetics.
+- Limited-edition cosmetics.
+- Promotional cosmetic codes.
+- Cosmetic bundles.
+- Purchase history.
+- Secure entitlement validation.
+
+Keep all cosmetic purchases visual-only.
+
+If payments are implemented, use an authorized payment provider and validate transactions through signed server-side webhooks.
+
+Never grant purchased cosmetics based only on frontend payment confirmation.
+
+## 23. Windows installer
+
+Create a professional Windows installer named:
+
+SteelClient-Setup.exe
+
+Installer requirements:
+
+- Custom Steel Client icon.
+- Installation directory selection.
+- Desktop shortcut.
+- Start menu shortcut.
+- Uninstall support.
+- Optional launch after installation.
+- Dependency checks.
+- Clean installation.
+- Upgrade existing installation.
+- Preserve user data.
+- Windows 10 compatibility.
+- Windows 11 compatibility.
+
+Default local data directory:
+
+%APPDATA%\SteelClient
+
+Store Minecraft instances, logs, configuration, cosmetics and caches in separate subdirectories.
+
+The installer must not require administrator privileges unless genuinely necessary.
+
+## 24. Automatic update system
+
+Build a secure launcher update system.
+
+Features:
+
+- Release channels.
+- Stable releases.
+- Beta releases.
+- Version checking.
+- Update notifications.
+- Download progress.
+- Signed update packages.
+- Integrity verification.
+- Safe installation.
+- Failed update recovery.
+- Rollback support.
+- Changelogs.
+
+Do not execute unsigned update packages.
+
+Keep launcher updates separate from Minecraft mod updates.
+
+## 25. Crash detection and recovery
+
+Build an intelligent crash reporting system.
+
+Detect common problems:
+
+- Missing Java.
+- Incorrect Java version.
+- Insufficient RAM.
+- Incompatible mods.
+- Missing dependencies.
+- Unsupported graphics drivers.
+- Corrupted game files.
+- Invalid JVM arguments.
+- Authentication errors.
+- Network failures.
+
+Provide actionable repair options.
+
+Include:
+
+- View logs.
+- Copy error.
+- Repair instance.
+- Disable recently installed mods.
+- Reset configuration.
+- Restore backup.
+- Export diagnostic report.
+
+Remove tokens, credentials and private information from exported logs.
+
+## 26. Animation requirements
+
+Add premium animations throughout the launcher:
+
+- Animated splash screen.
+- Metallic logo reveal.
+- Smooth page transitions.
+- Animated navigation.
+- Button hover effects.
+- Card entrance animations.
+- Loading skeletons.
+- Animated download progress.
+- Character idle animations.
+- Cosmetic animations.
+- Notification transitions.
+- Smooth modal opening.
+- Animated tooltips.
+- Subtle ambient particles.
+
+Animations should be GPU-efficient and configurable.
+
+Include reduced-motion and animation-disabled settings.
+
+Avoid unnecessary animations that increase CPU or memory consumption.
+
+## 27. Security requirements
+
+Implement:
+
+- Secure HTTPS communication.
+- Strict OAuth validation.
+- Secure token storage.
+- Content Security Policy.
+- Restricted Tauri capabilities.
+- Validated filesystem paths.
+- Protection against path traversal.
+- Protection against malicious archive extraction.
+- Download integrity verification.
+- Signed update manifests.
+- Rate limiting.
+- Role-based access control.
+- Input sanitization.
+- Database query parameterization.
+- Audit logging.
+- Dependency security scanning.
+- Privacy controls.
+- Account deletion.
+
+Never collect browser passwords, Discord tokens, Microsoft passwords or unrelated personal files.
+
+Never include hidden background miners, unwanted advertisements or undisclosed telemetry.
+
+## 28. Offline functionality
+
+When Steel services are unavailable:
+
+- Allow permitted local gameplay.
+- Preserve locally installed profiles.
+- Allow access to local mod management.
+- Preserve HUD configurations.
+- Use cached cosmetic previews where appropriate.
+- Display a clear backend connection warning.
+- Reconnect automatically when services return.
+
+Do not allow offline mode to grant unauthorized premium cosmetic ownership.
+
+## 29. Project structure
+
+Create a maintainable monorepo:
+
+    steel-client/
+      apps/
+        launcher/
+        admin-dashboard/
+      services/
+        api/
+        presence/
+        cosmetic-service/
+      minecraft/
+        steel-core/
+        version-adapters/
+      packages/
+        ui/
+        shared-types/
+        protocol/
+        config/
+      assets/
+        branding/
+        cosmetics/
+        environments/
+      database/
+        migrations/
+        seeds/
+      infrastructure/
+        docker/
+        nginx/
+      installer/
+      scripts/
+      tests/
+      docs/
+      .github/
+        workflows/
+      .env.example
+      docker-compose.yml
+      README.md
+
+Include all necessary build configurations and dependency lockfiles.
+
+## 30. Testing and quality assurance
+
+Implement automated tests for:
+
+- Launcher installation.
+- Minecraft version resolution.
+- File downloading.
+- Hash verification.
+- Java detection.
+- Game launching.
+- Account authentication.
+- Mod installation.
+- Mod dependency resolution.
+- Cosmetic ownership.
+- Cosmetic synchronization.
+- Discord integration.
+- Friends system.
+- WebSocket reconnection.
+- HUD persistence.
+- Update verification.
+- Backend authorization.
+- Admin permissions.
+
+Test Windows 10 on actual hardware or a suitable virtual machine.
+
+Test low-end, mid-range and high-end hardware configurations.
+
+Document measured performance rather than fabricated benchmark numbers.
+
+## 31. Deployment
+
+Provide:
+
+- Docker Compose backend deployment.
+- PostgreSQL setup.
+- Redis setup.
+- Reverse proxy configuration.
+- HTTPS configuration.
+- Environment variable documentation.
+- Database migration commands.
+- Backup and restoration commands.
+- Production deployment guide.
+- GitHub Actions build workflows.
+- Windows release build workflow.
+- Fabric mod compilation workflow.
+
+Keep backend URLs configurable.
+
+Do not hardcode development endpoints into production builds.
+
+## 32. Mandatory development phases
+
+Phase 1: Working Windows launcher and authorized Minecraft launching.
+
+Phase 2: Fabric installation and mod management.
+
+Phase 3: Steel Core mod and in-game interface.
+
+Phase 4: Performance modules and HUD editor.
+
+Phase 5: Cosmetic models and wardrobe.
+
+Phase 6: Backend and cross-player cosmetic synchronization.
+
+Phase 7: Discord integration and friends system.
+
+Phase 8: Admin dashboard and release management.
+
+Phase 9: Installer, updates, security testing and optimization.
+
+Complete and test each phase before proceeding.
+
+## 33. Final deliverables
+
+Deliver:
+
+- Complete launcher source code.
+- Complete Steel Core Java source code.
+- Compiled Fabric mod JAR.
+- Windows installer EXE.
+- Portable launcher build where feasible.
+- Complete backend source code.
+- Admin dashboard source code.
+- Original cosmetic assets.
+- Original branding assets.
+- Database migrations.
+- Docker deployment files.
+- Environment configuration examples.
+- Build instructions.
+- Installation instructions.
+- User documentation.
+- Test reports.
+- Dependency license notices.
+- Known limitations.
+
+## 34. Final instructions
+
+Do not stop after creating a beautiful UI.
+
+Every implemented button must perform a real function.
+
+Do not use fake progress bars, fake player counts, fake authentication, fake cosmetic synchronization or placeholder APIs in production.
+
+Do not claim features are completed until they have been implemented and tested.
+
+If an external service requires credentials, create a secure configuration interface and clearly document the requirement.
+
+If a dependency is incompatible with Minecraft 1.21.11, identify the incompatibility and implement a supported alternative where possible.
+
+Prioritize actual functionality, performance, security, maintainability and a premium user experience.
+
+The final product should be an original, genuinely functional Minecraft client named Steel Client.
+
+Begin by inspecting the attached reference image, planning the architecture, creating the repository and implementing the first working Minecraft launch flow.

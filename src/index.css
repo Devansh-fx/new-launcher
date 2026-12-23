@@ -1,0 +1,318 @@
+@import "tailwindcss";
+
+@theme {
+  --color-steel-bg: #07080A;
+  --color-steel-secondary: #0C0E12;
+  --color-steel-surface: #12151A;
+  --color-steel-hover: #1A1E25;
+  --color-steel-border: #232730;
+  --color-steel-card: #12151A;
+  --color-steel-elevated: #1A1E25;
+  --color-steel-silver: #CBD2DC;
+  --color-steel-accent: #FF7818;
+  --color-steel-accent-light: #FFA356;
+  --color-steel-text: #F5F6F8;
+  --color-steel-muted: #9097A3;
+  --color-steel-success: #36D399;
+  --color-steel-error: #EF4444;
+  --font-display: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-mc: "Silkscreen", "JetBrains Mono", monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --steel-bg: #07080A;
+  --steel-secondary: #0C0E12;
+  --steel-surface: #12151A;
+  --steel-hover: #1A1E25;
+  --steel-border: rgba(203, 210, 220, 0.08);
+  --steel-silver: #CBD2DC;
+  --steel-accent: #FF7818;
+  --steel-accent-light: #FFA356;
+  --steel-text: #F5F6F8;
+  --steel-muted: #9097A3;
+  --steel-online: #36D399;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  background-color: #07080A;
+  color: #F5F6F8;
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-display {
+  font-family: "Inter", ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+.font-mono {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+.font-mc {
+  font-family: "Silkscreen", "JetBrains Mono", monospace;
+  letter-spacing: 0.04em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Restraint-first minimal scrollbars */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(203, 210, 220, 0.14);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 120, 24, 0.38);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* V4 Layered Obsidian & Brushed Metallic Surfaces (minimal visible borders) */
+.steel-panel {
+  background-color: rgba(12, 14, 18, 0.88);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04), 0 16px 40px -20px rgba(0, 0, 0, 0.8);
+}
+
+.steel-surface {
+  background: linear-gradient(180deg, rgba(20, 23, 29, 0.9) 0%, rgba(13, 15, 19, 0.94) 100%);
+  border: 1px solid rgba(203, 210, 220, 0.08);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045), 0 12px 32px -18px rgba(0, 0, 0, 0.78);
+}
+
+.steel-input {
+  background-color: rgba(9, 11, 14, 0.85);
+  border: 1px solid rgba(203, 210, 220, 0.1);
+  color: #F5F6F8;
+  transition: border-color 160ms ease, box-shadow 160ms ease, background-color 160ms ease;
+}
+
+.steel-input:focus {
+  outline: none;
+  border-color: rgba(255, 120, 24, 0.7);
+  box-shadow: 0 0 0 2px rgba(255, 120, 24, 0.15);
+  background-color: rgba(12, 14, 18, 0.96);
+}
+
+.steel-button-primary {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(180deg, #FFA356 0%, #FF7818 52%, #E25E0A 100%);
+  color: #07080A;
+  box-shadow: 0 10px 30px -10px rgba(255, 120, 24, 0.65), inset 0 1px 0 rgba(255, 238, 218, 0.62);
+  transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), filter 160ms ease, box-shadow 180ms ease;
+}
+
+.steel-button-primary::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(108deg, transparent 28%, rgba(255, 255, 255, 0.38) 50%, transparent 72%);
+  transform: translateX(-115%);
+  transition: transform 540ms cubic-bezier(0.16, 1, 0.3, 1);
+  pointer-events: none;
+}
+
+.steel-button-primary:hover::after {
+  transform: translateX(115%);
+}
+
+.steel-button-primary:hover {
+  filter: brightness(1.07);
+  box-shadow: 0 14px 36px -10px rgba(255, 120, 24, 0.8), inset 0 1px 0 rgba(255, 242, 226, 0.72);
+}
+
+.steel-button-primary:active {
+  transform: scale(0.975);
+}
+
+.steel-range {
+  accent-color: #FF7818;
+}
+
+.pixelated {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+/* V4 Cursor-Reactive Ambient Glow (zero re-renders, CSS variable driven) */
+.steel-cursor-ambient {
+  background: radial-gradient(
+    520px circle at var(--mx, 50%) var(--my, 35%),
+    rgba(255, 120, 24, 0.045),
+    rgba(203, 210, 220, 0.018) 38%,
+    transparent 70%
+  );
+  transition: opacity 300ms ease;
+}
+
+/* V4 3D Perspective Tilt Card + Specular Brushed Sheen */
+.steel-tilt-card {
+  position: relative;
+  transform-style: preserve-3d;
+  transition: transform 220ms cubic-bezier(0.22, 1, 0.36, 1), box-shadow 220ms ease;
+  will-change: transform;
+}
+
+.steel-tilt-sheen {
+  pointer-events: none;
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  opacity: 0;
+  background: radial-gradient(
+    280px circle at var(--sx, 50%) var(--sy, 50%),
+    rgba(255, 180, 120, 0.14),
+    rgba(255, 255, 255, 0.04) 40%,
+    transparent 70%
+  );
+  transition: opacity 220ms ease;
+}
+
+.steel-tilt-card:hover .steel-tilt-sheen {
+  opacity: 1;
+}
+
+.steel-magnetic {
+  transition: transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
+}
+
+/* V4 Animated Metallic Logo Sheen */
+.steel-logo-animated::after {
+  content: "";
+  position: absolute;
+  inset: -20%;
+  background: linear-gradient(115deg, transparent 36%, rgba(255, 155, 69, 0.52) 50%, transparent 64%);
+  transform: translateX(-140%);
+  animation: steelSheenIdle 5.5s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+  pointer-events: none;
+}
+
+@keyframes steelSheenIdle {
+  0%, 62% {
+    transform: translateX(-140%);
+    opacity: 0;
+  }
+  70% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(140%);
+    opacity: 0;
+  }
+}
+
+@keyframes subtleDrift {
+  0%, 100% {
+    transform: translate3d(0, 0, 0);
+  }
+  50% {
+    transform: translate3d(0, -10px, 0);
+  }
+}
+
+@keyframes snowFall {
+  0% {
+    transform: translate3d(0, -10vh, 0);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.75;
+  }
+  85% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(24px, 108vh, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes splashLineGrow {
+  0% {
+    transform: scaleX(0);
+    opacity: 0;
+  }
+  40% {
+    opacity: 1;
+  }
+  100% {
+    transform: scaleX(1);
+    opacity: 0.9;
+  }
+}
+
+@keyframes splashLogoSweep {
+  0% {
+    transform: translateX(-120%) skewX(-18deg);
+    opacity: 0;
+  }
+  30% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+    opacity: 0;
+  }
+}
+
+@keyframes wizardFadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes resourceBarShimmer {
+  0% {
+    transform: translateX(-100%);
+  }
+  100% {
+    transform: translateX(300%);
+  }
+}
+
+.animate-splash-line {
+  animation: splashLineGrow 560ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-splash-sweep {
+  animation: splashLogoSweep 920ms cubic-bezier(0.16, 1, 0.3, 1) 420ms forwards;
+}
+
+.animate-wizard-step {
+  animation: wizardFadeIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-resource-shimmer {
+  animation: resourceBarShimmer 1.8s cubic-bezier(0.4, 0, 0.2, 1) infinite;
+}

@@ -1,0 +1,18 @@
+[package]
+name = "steel-client"
+version = "5.0.0"
+description = "Steel Client — Next-generation Minecraft Java Edition launcher"
+authors = ["Steel Client Contributors"]
+edition = "2021"
+
+[lib]
+name = "steel_client_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
